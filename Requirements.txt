@@ -1,0 +1,5 @@
+yfinance
+pandas
+lightgbm
+scikit-learn
+requests
